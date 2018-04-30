@@ -25,4 +25,4 @@ This is a list of limitations & workarounds which are applied to specific browse
 * **Edge (all versions)** - HTML `<input type="date">` elements are manipulated via a JavaScript workaround.
     * The browser-based UI for entering/selecting dates is unusable with web driver
 * **Firefox (all versions)** - HTML `<input type="date">` elements are manipulated via a JavaScript workaround
-    * Modifying the element value via a web driver incorrectly fails, reporting that the element is read-only
+    * Modifying the element value via a web driver fails, reporting that the element is read-only when it is not
