@@ -1,4 +1,3 @@
-# Browser Workarounds
 This is a list of limitations & workarounds which are applied to specific browsers & versions via the **Browser Flags** mechanism.  These named flags mark a WebDriver instance as having a specific limitation/difference to the expectations, and where they are found, the JavaScript workaround is automatically applied when performing the associated action.
 
 ## HTML `<select>` elements
